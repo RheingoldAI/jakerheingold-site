@@ -190,5 +190,13 @@
     "run_label": "sat",
     "week": 12,
     "file": "history/2026-w12-sat-20261128.json"
+  },
+  {
+    "id": "2026-w13-manual-20261204",
+    "date": "2026-12-04",
+    "generated_at": "2026-12-04T07:29:50.637275+00:00",
+    "run_label": "manual",
+    "week": 13,
+    "file": "history/2026-w13-manual-20261204.json"
   }
 ]
