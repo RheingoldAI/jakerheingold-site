@@ -222,5 +222,13 @@
     "run_label": "manual",
     "week": 14,
     "file": "history/2026-w14-manual-20261213.json"
+  },
+  {
+    "id": "2026-w15-thu-20261217",
+    "date": "2026-12-17",
+    "generated_at": "2026-12-17T17:38:16.195614+00:00",
+    "run_label": "thu",
+    "week": 15,
+    "file": "history/2026-w15-thu-20261217.json"
   }
 ]
