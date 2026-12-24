@@ -238,5 +238,13 @@
     "run_label": "sat",
     "week": 15,
     "file": "history/2026-w15-sat-20261219.json"
+  },
+  {
+    "id": "2026-w16-thu-20261224",
+    "date": "2026-12-24",
+    "generated_at": "2026-12-24T18:17:10.366304+00:00",
+    "run_label": "thu",
+    "week": 16,
+    "file": "history/2026-w16-thu-20261224.json"
   }
 ]
